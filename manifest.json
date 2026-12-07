@@ -194,7 +194,7 @@
           "approxSizeMB": 563,
           "tag": "osm-data",
           "file": "au-nsw-act",
-          "updatedAt": "2026-11-11T08:52:11Z",
+          "updatedAt": "2026-12-07T23:58:48Z",
           "tileParts": {
             "files": [
               "au-nsw-act.tiles.1.db",
@@ -230,6 +230,10 @@
             "approxSizeMB": 29,
             "updatedAt": "2026-11-20T22:52:36Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "1dbba51df3a14e91f7507da29484f1e3dc23f568544dc302e3ae4ecfd672328f",
+            "aerxg": "2e2c1285f3bd4c51d06c0de9287763eba4bcc30384e8dd96004f0d31b10e18ff"
           }
         },
         {
@@ -245,7 +249,7 @@
           "approxSizeMB": 599,
           "tag": "osm-data",
           "file": "au-vic",
-          "updatedAt": "2026-11-11T08:46:19Z",
+          "updatedAt": "2026-12-07T23:51:40Z",
           "tileParts": {
             "files": [
               "au-vic.tiles.1.db",
@@ -275,6 +279,10 @@
             "approxSizeMB": 27,
             "updatedAt": "2026-11-20T22:52:21Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "8aa9501f00a02ef447d2766d5b4592a92a7b0688ad345079d86e6780818ba9f0",
+            "aerxg": "ec2a9fede8c2cc676ca69b0c1a34609509e6a22d2f97a6e499609d29b0f54905"
           }
         },
         {
@@ -290,7 +298,7 @@
           "approxSizeMB": 306,
           "tag": "osm-data",
           "file": "au-qld",
-          "updatedAt": "2026-11-11T08:49:23Z",
+          "updatedAt": "2026-12-07T23:54:38Z",
           "tileParts": {
             "files": [
               "au-qld.tiles.1.db",
@@ -321,6 +329,10 @@
             "approxSizeMB": 22,
             "updatedAt": "2026-11-20T22:52:37Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "749dc4eeb921b58e43de24c7c3e2ed497425361a783dc1178ccc9851f0b6e1d9",
+            "aerxg": "e8bc6f12e6ccd8e5a59aed3572629ad584b47c290db8125f8b3f4b82b715a53a"
           }
         },
         {
@@ -336,7 +348,7 @@
           "approxSizeMB": 111,
           "tag": "osm-data",
           "file": "au-sa",
-          "updatedAt": "2026-11-11T08:40:52Z",
+          "updatedAt": "2026-12-07T23:46:41Z",
           "tileParts": {
             "files": [
               "au-sa.tiles.1.db",
@@ -357,6 +369,10 @@
             "approxSizeMB": 10,
             "updatedAt": "2026-11-20T22:52:22Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "da633fae50137ae08ff1557f3d83238ab723c1a07e96ef55b0bf3ea0041e19d0",
+            "aerxg": "7e3633d37dc5242fdf493548de1ab9fb8126d78c35c219fa8d22da6894b744be"
           }
         },
         {
@@ -372,7 +388,7 @@
           "approxSizeMB": 179,
           "tag": "osm-data",
           "file": "au-wa",
-          "updatedAt": "2026-11-11T08:41:30Z",
+          "updatedAt": "2026-12-07T23:47:11Z",
           "tileParts": {
             "files": [
               "au-wa.tiles.1.db",
@@ -399,6 +415,10 @@
             "approxSizeMB": 12,
             "updatedAt": "2026-11-20T22:52:14Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "3507a28634fb372bab69e42b652c6db2361a0568b7999f39784e989bc4e0073f",
+            "aerxg": "dc1cc2bf556464c3690580aae6234cbdf33f221d13c4bca81924a2dc56607671"
           }
         },
         {
@@ -414,7 +434,7 @@
           "approxSizeMB": 40,
           "tag": "osm-data",
           "file": "au-nt",
-          "updatedAt": "2026-11-11T08:39:17Z",
+          "updatedAt": "2026-12-07T23:44:41Z",
           "tileParts": {
             "files": [
               "au-nt.tiles.1.db",
@@ -431,6 +451,10 @@
             "approxSizeMB": 1,
             "updatedAt": "2026-11-20T22:51:50Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "bc4b6861480dc4c8d3a642a16c5142b33bd02de451744d85ec1838a818d2d669",
+            "aerxg": "8dd9cb9cc502326272ae714f1defd7401e7a5996ca9f79fe3cb6645571ef446d"
           }
         },
         {
@@ -446,7 +470,7 @@
           "approxSizeMB": 72,
           "tag": "osm-data",
           "file": "au-tas",
-          "updatedAt": "2026-11-11T08:41:10Z",
+          "updatedAt": "2026-12-07T23:46:53Z",
           "tileParts": {
             "files": [
               "au-tas.tiles.1.db",
@@ -463,6 +487,10 @@
             "approxSizeMB": 3,
             "updatedAt": "2026-11-20T22:51:55Z",
             "source": "g-naf_nov26_allstates_gda2020_psv_120.zip"
+          },
+          "sha256": {
+            "aerx": "229a40d1749b4a331f427ba8de9f6a01cac0cd5051f9d00612021ac108392b07",
+            "aerxg": "7c9bf2d6a00db74252ecdf2a0921dc31dd414fef8708286a0ff908ea478bd4a9"
           }
         }
       ]
