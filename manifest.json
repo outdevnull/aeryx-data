@@ -1283,15 +1283,19 @@
       "id": "FJ",
       "name": "Fiji",
       "bbox": [
-        174.588,
-        -21.712,
-        -178.216,
-        -12.475
+        176.8,
+        -19.3,
+        179.999,
+        -15.6
       ],
-      "published": false,
+      "published": true,
       "tag": "osm-data",
       "file": "fj",
-      "updatedAt": null
+      "updatedAt": "2026-12-07T23:47:12Z",
+      "sha256": {
+        "aerx": "71f4d8246192165d89d7333599371cf0527d46799502d42003f267887ac85d00",
+        "aerxg": "0f2733fa22c9a3393e05955d630eefcc0a2ea2319181f5b31ab4c63882abf597"
+      }
     },
     {
       "id": "FK",
