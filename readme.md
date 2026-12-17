@@ -75,6 +75,16 @@ rectangles when downloading. Fiji, Kiribati, New Zealand and Russia wrap the
 same way. Antarctica genuinely circles the globe, so it keeps
 `[-180, ..., 180, ...]`, which the app refuses to download as one box.
 
+**`outline`** (optional, Feature Doc 0105, 2026-12-17) is the region's real
+border: a list of rings, each a Google encoded polyline (lat then lon,
+precision 1e5), outer rings only. The apps pick the region you are in by
+outline first and fall back to `bbox` where there is none, because boxes
+overlap at state borders (Victoria's box takes in Canberra). Written by
+[`tools/region_outlines.py`](https://github.com/outdevnull/aeryx/blob/main/tools/region_outlines.py)
+in `outdevnull/aeryx` from Natural Earth admin-1, currently for Australia's
+7 regions only. Encoded rather than `[lon, lat]` arrays so the file stays
+small (this file is indented, one number per line). Older app builds ignore it.
+
 **File names are the country's `id`, lowercased** (2026-09-28; was the
 internet ccTLD code from 2026-09-27): a whole country is just its code
 (`fr`, `nz`, `gb`, `xk`), a split country's regions are
